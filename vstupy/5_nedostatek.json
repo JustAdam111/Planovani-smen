@@ -1,0 +1,13 @@
+{
+  "dny": 7,
+  "denni": 2,
+  "nocni": 2,
+  "lekari": {
+    "Adam": {"volno": [5]},
+    "Barbora": {"volno": [5]},
+    "Cyril": {"volno": [5]},
+    "David": {"volno": [5]},
+    "Eva": {},
+    "Filip": {}
+  }
+}

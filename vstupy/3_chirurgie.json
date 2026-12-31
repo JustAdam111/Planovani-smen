@@ -1,0 +1,17 @@
+{
+  "dny": 7,
+  "denni": 2,
+  "nocni": 2,
+  "potreba": {"chirurgie": 1},
+  "lekari": {
+    "Adam": {"umi": ["chirurgie"]},
+    "Barbora": {"umi": ["chirurgie"]},
+    "Cyril": {"umi": ["chirurgie"]},
+    "David": {"s_jednim_z": ["Adam", "Gabriela"]},
+    "Eva": {"volno": [2, 4]},
+    "Filip": {"volno": [6, 7]},
+    "Gabriela": {"umi": ["chirurgie", "intenzivni"], "bez_dvou_noci": true},
+    "Hana": {"umi": ["anesteziologie"], "pouze": "D"}
+  },
+  "nespolu": [{"dvojice": ["Barbora", "Cyril"]}]
+}
